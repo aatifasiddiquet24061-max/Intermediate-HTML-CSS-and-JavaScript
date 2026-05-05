@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task 2 Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <h2>My Project</h2>
+    <div>
+        <a href="#">Home</a>
+        <a href="#">Contact</a>
+        <a href="#">To-Do</a>
+    </div>
+</div>
+
+<!-- Main Container -->
+<div class="container">
+
+    <!-- Contact Form -->
+    <div class="card">
+        <h2>Contact Form</h2>
+
+        <form id="form">
+            <input type="text" id="name" placeholder="Enter Name">
+            <input type="email" id="email" placeholder="Enter Email">
+            <textarea id="message" placeholder="Enter Message"></textarea>
+            <button type="submit">Submit</button>
+        </form>
+
+        <p id="successMsg"></p>
+    </div>
+
+    <!-- To-Do List -->
+    <div class="card">
+        <h2>To-Do List</h2>
+
+        <input type="text" id="taskInput" placeholder="Enter task">
+        <button onclick="addTask()">Add Task</button>
+
+        <ul id="taskList"></ul>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
